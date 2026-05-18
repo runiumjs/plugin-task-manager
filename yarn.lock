@@ -501,19 +501,19 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.55.1.tgz#f79437939020b83057faf07e98365b1fa51c458b"
   integrity sha512-SPEpaL6DX4rmcXtnhdrQYgzQ5W2uW3SCJch88lB2zImhJRhIIK44fkUrgIV/Q8yUNfw5oyZ5vkeQsZLhCb06lw==
 
-"@runium/types-core@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@runium/types-core/-/types-core-1.0.1.tgz#c1b7262e2f2463572bf968eba5d460e2ef87df12"
-  integrity sha512-HPUNEX/7QzyG0Lx2tV6udTaUISG080aLD16mcW3r2c9gHpZfW9xc6SYao6GHU3SXAg2pa7EBDDPjweDLDn9ieg==
+"@runium/types-core@^1.0.3":
+  version "1.0.3"
+  resolved "https://registry.yarnpkg.com/@runium/types-core/-/types-core-1.0.3.tgz#fdc10441cc9981e70785c646cc9411cf0515b4aa"
+  integrity sha512-efcdbSidViWph/1hprWq+QmUKP2asKT1wGcULMXjmnUQsx09JhheYx4FClSKF3KRuBnxa4pBd3n6UbqR9iQw5g==
   dependencies:
     "@types/node" "^22.18.0"
 
-"@runium/types-plugin@2026.2.0":
-  version "2026.2.0"
-  resolved "https://registry.yarnpkg.com/@runium/types-plugin/-/types-plugin-2026.2.0.tgz#58a39cbeef40e26e67ace9d0bcef418b4a8e7d8a"
-  integrity sha512-ooHP598eFlto/HtoQTaHPROvzMxOKPKOkR2AI4mEZ6PVfcvr10EzU00VLs6FivDWbA0sfppAt5ClAtnSyo2wpQ==
+"@runium/types-plugin@2026.3.0":
+  version "2026.3.0"
+  resolved "https://registry.yarnpkg.com/@runium/types-plugin/-/types-plugin-2026.3.0.tgz#609abfc4602bb1286ccbf2859857c4a351e0f6b9"
+  integrity sha512-P3Hv2aoCgO9u5BMvNZNvXkylONb4Neza+dw3AU07vQOJ0hc8K8tcmgN74+yvtOlWzVK7waBYO8NUCoRiN+94QA==
   dependencies:
-    "@runium/types-core" "^1.0.1"
+    "@runium/types-core" "^1.0.3"
     "@types/node" "^22.18.0"
     ajv "^8.17.1"
     commander "^14.0.2"
