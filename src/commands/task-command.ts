@@ -40,6 +40,8 @@ export abstract class TaskCommand extends runium.class.RuniumCommand {
     project: string,
     isFile: boolean
   ): Promise<void> {
+    const clearSpinner = runium.output.spinner(() => true, 'Processing...');
+
     let projectId = null;
     if (project) {
       projectId = isFile ? runium.utils.pathToId(project) : project;
@@ -55,6 +57,8 @@ export abstract class TaskCommand extends runium.class.RuniumCommand {
       action: this.action,
     });
     client.disconnect();
+
+    clearSpinner();
 
     if (!Array.isArray(result) && result && result.error) {
       throw new runium.class.RuniumError(
@@ -80,7 +84,7 @@ export abstract class TaskCommand extends runium.class.RuniumCommand {
       });
       runium.output.table(outputData, ['project', 'result']);
     } else {
-      runium.output.log(
+      runium.output.warn(
         project
           ? `Project "${project}" not started`
           : 'No started projects found'

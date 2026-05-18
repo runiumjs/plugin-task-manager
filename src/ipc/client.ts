@@ -1,5 +1,5 @@
+import { randomUUID } from 'node:crypto';
 import { IPCClient, IPCSocket } from 'ipc-eventer';
-import { randomUUID } from 'crypto';
 import { JSONObject } from '@runium/types-plugin';
 import { ErrorCode } from '../constants.js';
 import { IPCRequest, IPCResponse, RequestHandler } from '../types.js';

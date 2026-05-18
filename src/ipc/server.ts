@@ -1,5 +1,5 @@
+import { randomUUID } from 'node:crypto';
 import { setTimeout } from 'node:timers';
-import { randomUUID } from 'crypto';
 import { IPCServer, IPCSocket } from 'ipc-eventer';
 import { ErrorCode, IPC_DAEMON_NO_CLIENTS_TIMEOUT } from '../constants.js';
 import { IPCRequest, IPCResponse } from '../types.js';

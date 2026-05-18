@@ -1,6 +1,6 @@
 {
   "name": "@runium/plugin-task-manager",
-  "version": "2026.2.0",
+  "version": "2026.3.0",
   "description": "Runium plugin for task management",
   "author": "TheBeastApp",
   "license": "MIT",
@@ -20,7 +20,7 @@
     "tasks"
   ],
   "devDependencies": {
-    "@runium/types-plugin": "2026.2.0",
+    "@runium/types-plugin": "2026.3.0",
     "@typescript-eslint/eslint-plugin": "^7.0.0",
     "@typescript-eslint/parser": "^7.0.0",
     "esbuild": "^0.25.11",
